@@ -24,9 +24,9 @@ The Customize screen lets you adjust the experience to your preference:
 
 ## Screenshots
 
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/main.png" alt="Main screen" width="300" /> 
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/dots.png" alt="Overlay dots screen" width="300" /> 
-<img src="fastlane/metadata/android-en-US/images/phoneScreenshots/settings.png"
+<img src="/fastlane/metadata/android/en-US/images/phoneScreenshots/main.png" alt="Main screen" width="300" /> 
+<img src="/fastlane/metadata/android/en-US/images/phoneScreenshots/dots.png" alt="Overlay dots screen" width="300" /> 
+<img src="/fastlane/metadata/android/en-US/images/phoneScreenshots/settings.png"
 alt="Settings screen" width="300" />
 
 ## License
