@@ -1,6 +1,6 @@
-# Motion Sickness
+# Motion-inator
 
-Motion Sickness Relief is an app that shows an overlay while you use your phone in a vehicle.
+Motion-inator is an app that shows an overlay while you use your phone in a vehicle.
 
 It aims to reduce motion sickness by drawing dots that drift with the vehicle's motion.
 
