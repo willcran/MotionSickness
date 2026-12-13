@@ -1,14 +1,14 @@
-# Motion Sickness Relief
+# Motion Sickness
 
-Motion Sickness Relief is an Android app that shows an overlay while you use your phone in a car, bus, or train.
+Motion Sickness Relief is an app that shows an overlay while you use your phone in a vehicle.
 
 It aims to reduce motion sickness by drawing dots that drift with the vehicle's motion.
 
 ## Features
 
 - **Standard & Accessibility Overlays** — use a standard system overlay, or grant Accessibility permission to have the cues drawn over everything, including the notification shade and lock screen.
-- **Quick Settings Tile** — toggle the cues instantly from your notification shade.
-- **Auto-start** — automatically activates when vehicle motion is detected (requires the "Physical activity" permission).
+- **Quick Settings Tile** — toggle the cues from your notification shade.
+- **Auto-start** — activates when vehicle motion is detected (requires the "Physical activity" permission).
 
 ## Customization
 
@@ -24,7 +24,10 @@ The Customize screen lets you adjust the experience to your preference:
 
 ## Screenshots
 
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/main.png" alt="Main screen" width="300" /> <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/dots.png" alt="Overlay dots screen" width="300" />
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/main.png" alt="Main screen" width="300" /> 
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/dots.png" alt="Overlay dots screen" width="300" /> 
+<img src="fastlane/metadata/android-en-US/images/phoneScreenshots/settings.png"
+alt="Settings screen" width="300" />
 
 ## License
 
